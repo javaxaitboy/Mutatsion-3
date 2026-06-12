@@ -1,0 +1,6 @@
+{
+  "name": "WorldExplorer",
+  "description": "Dunyo Davlatlari Ma'lumotlar Platformasi - REST Countries API va Favorites tizimi bilan",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
